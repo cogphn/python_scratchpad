@@ -1,0 +1,14 @@
+[project]
+name = "proxmox-scripts"
+version = "0.1.0"
+description = "Capture Proxmox VE VM definitions and re-create them"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8.3"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
